@@ -1,0 +1,24 @@
+{
+  "name": "jenilproject",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "passport": "^0.7.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JenilGadhiya25/Jenilproject.git"
+  },
+  "bugs": {
+    "url": "https://github.com/JenilGadhiya25/Jenilproject/issues"
+  },
+  "homepage": "https://github.com/JenilGadhiya25/Jenilproject#readme",
+  "keywords": [],
+  "description": ""
+}
